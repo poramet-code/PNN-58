@@ -1,0 +1,10 @@
+<!doctype html><html lang="th"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="style.css"><div id="toast" role="alert" hidden></div>
+<title>PNN ผู้ดูแล</title><body class="admin"><header><h1>PNN Admin</h1></header><main>
+<div class="card" id="login"><input id="pw" type="password" placeholder="รหัสผ่าน"><button id="go">เข้าสู่ระบบ</button></div>
+<div id="app" hidden><nav><button data-t="dash">ภาพรวม</button><button data-t="att">เช็คชื่อ</button><button data-t="evt">กิจกรรม</button><button data-t="mem">สมาชิก</button></nav>
+<select id="sel"></select>
+<section id="dash"><div class="kpi" id="kpi"></div><div class="card" id="dept"></div></section>
+<section id="att" class="card" hidden><input id="q" placeholder="ค้นหาชื่อ รหัส ฝ่าย สถานะ"><button id="csv">ส่งออก CSV</button><div id="tb"></div></section>
+<section id="evt" class="card" hidden><button id="tog">เปิด/ปิดกิจกรรมที่เลือก</button><h3>สร้างกิจกรรม</h3><input id="name" placeholder="ชื่อกิจกรรม"><label>วันที่<input id="date" type="date"></label><label>เปิด<input id="start" type="time"></label><label>เริ่มสาย<input id="late" type="time"></label><label>ปิด<input id="end" type="time"></label><button id="add">สร้างและเปิด</button></section>
+<section id="mem" class="card" hidden><p>วางแถวจากชีต: รหัส, ชื่อ, ชื่อเล่น, ปี, คณะ, ฝ่าย (ใส่ 0 ช่องที่ 7 เพื่อระงับ) รหัสซ้ำจะอัปเดต</p><textarea id="text" rows="8"></textarea><button id="imp">บันทึกสมาชิก</button><div id="ml"></div></section>
+</div></main><script src="app.js"></script><script src="admin.js"></script>

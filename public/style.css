@@ -1,0 +1,13 @@
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;font:16px "Noto Sans Thai",system-ui,sans-serif;background:#f3f5fa;color:#0f172a}
+header{background:linear-gradient(135deg,#0b1f4d,#3730a3);color:#fff;padding:24px 16px;text-align:center;border-bottom:4px solid #d4a72c}
+h1{margin:0;font-size:1.35rem}main{max-width:900px;margin:auto;padding:16px 16px 80px}
+.card{background:#fff;border-radius:18px;padding:18px;margin-bottom:14px;box-shadow:0 8px 24px -16px #1e1b4b80;overflow-x:auto}
+input,select,textarea,button{font:inherit;width:100%;padding:12px;margin:5px 0;border-radius:12px;border:1px solid #cbd5e1}
+button{background:#3730a3;color:#fff;border:0;font-weight:600;cursor:pointer}button:disabled{opacity:.6}.busy::after{content:" …"}
+table{width:100%;border-collapse:collapse;font-size:.9rem;white-space:nowrap}th,td{text-align:left;padding:9px;border-bottom:1px solid #e2e8f0}th{color:#3730a3}
+.kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:10px;margin-bottom:14px}.kpi div{background:#fff;border-radius:14px;padding:12px;border-top:3px solid #d4a72c}.kpi b{display:block;font-size:1.6rem}
+nav{position:fixed;bottom:0;left:0;right:0;display:flex;gap:6px;padding:8px;background:#0b1f4d}nav button{margin:0;background:#ffffff1f}
+progress{width:100%;accent-color:#3730a3}
+#toast{position:fixed;top:12px;left:12px;right:12px;background:#0f172a;color:#fff;padding:14px;border-radius:12px;z-index:9}
+@media(min-width:1150px){nav{top:0;right:auto;width:180px;flex-direction:column;padding-top:24px}body.admin{padding-left:180px}}
